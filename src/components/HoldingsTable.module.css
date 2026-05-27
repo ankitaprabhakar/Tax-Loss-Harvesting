@@ -1,0 +1,298 @@
+.section {
+  margin-top: 8px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.countBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-full);
+  padding: 2px 8px;
+  letter-spacing: 0.3px;
+}
+
+.viewAllBtn {
+  font-size: 12px;
+  color: var(--text-accent);
+  background: none;
+  border: none;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.viewAllBtn:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.tableWrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.tableScroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 700px;
+}
+
+/* ── Head ── */
+.table thead tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.table thead th {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.sellHeader {
+  text-align: right !important;
+}
+
+/* ── Body ── */
+.row {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background: var(--bg-card-hover);
+}
+
+.rowSelected {
+  background: var(--bg-selected) !important;
+}
+
+.rowSelected:hover {
+  background: var(--bg-selected-hover) !important;
+}
+
+.table td {
+  padding: 12px 14px;
+  vertical-align: middle;
+}
+
+/* ── Cells ── */
+.checkCell {
+  width: 44px;
+  padding-left: 16px !important;
+  padding-right: 8px !important;
+}
+
+.assetCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #1e2436;
+  flex-shrink: 0;
+}
+
+.logoFallback {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #1e2a46;
+  border: 1px solid #2a3a5e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-accent);
+  flex-shrink: 0;
+  letter-spacing: 0.3px;
+}
+
+.coinSymbol {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.coinName {
+  font-size: 11px;
+  color: var(--text-secondary);
+  max-width: 130px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+.monoVal {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.subVal {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 3px;
+  font-family: var(--font-mono);
+}
+
+.gainPos {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-gain);
+}
+
+.gainNeg {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-loss);
+}
+
+.balanceNote {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  font-family: var(--font-mono);
+}
+
+.neutral {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+
+.sellCell {
+  text-align: right;
+}
+
+.sellTag {
+  display: inline-block;
+  background: var(--bg-badge-sell);
+  color: var(--text-sell);
+  border: 1px solid var(--border-sell);
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  white-space: nowrap;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ── Footer ── */
+.tableFooter {
+  border-top: 1px solid var(--border);
+  padding: 12px;
+  text-align: center;
+}
+
+.footerBtn {
+  font-size: 13px;
+  color: var(--text-accent);
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  padding: 6px 16px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s;
+}
+
+.footerBtn:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+/* ── States ── */
+.emptyState {
+  text-align: center;
+  padding: 40px !important;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.errorState {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: var(--radius-md);
+  color: #fca5a5;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* ── Skeleton ── */
+.skeletonRow td {
+  padding: 14px !important;
+}
+
+.skeletonCell {
+  height: 14px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    90deg,
+    #1a2030 25%,
+    #1e2840 50%,
+    #1a2030 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

@@ -1,0 +1,115 @@
+/* ── Reset & Base ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Background */
+  --bg-page: #0b0e18;
+  --bg-card: #131720;
+  --bg-card-hover: #161b26;
+  --bg-inset: #0f1320;
+  --bg-blue: #102248;
+  --bg-blue-inset: rgba(0, 0, 0, 0.18);
+  --bg-selected: rgba(59, 130, 246, 0.07);
+  --bg-selected-hover: rgba(59, 130, 246, 0.11);
+  --bg-badge-gain: rgba(34, 197, 94, 0.1);
+  --bg-badge-sell: rgba(59, 130, 246, 0.12);
+
+  /* Borders */
+  --border: #1e2436;
+  --border-card: #1e2436;
+  --border-blue: #1e3a70;
+  --border-blue-inset: rgba(255, 255, 255, 0.07);
+  --border-gain: rgba(34, 197, 94, 0.28);
+  --border-sell: rgba(59, 130, 246, 0.28);
+  --border-focus: #3b82f6;
+
+  /* Text */
+  --text-primary: #e8eaf0;
+  --text-secondary: #8892a4;
+  --text-muted: #545e70;
+  --text-gain: #22c55e;
+  --text-loss: #f87171;
+  --text-accent: #60a5fa;
+  --text-sell: #93c5fd;
+  --text-savings: #4ade80;
+
+  /* Brand */
+  --accent: #3b82f6;
+  --accent-dim: #1d4ed8;
+
+  /* Typography */
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'DM Mono', 'Fira Code', monospace;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+input[type='checkbox'] {
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #252d40;
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e3a54;
+}
+
+/* ── Utility ── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

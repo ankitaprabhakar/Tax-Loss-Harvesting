@@ -1,0 +1,22 @@
+.main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+.cardsRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 720px) {
+  .cardsRow {
+    grid-template-columns: 1fr;
+  }
+
+  .main {
+    padding: 20px 14px 48px;
+  }
+}
